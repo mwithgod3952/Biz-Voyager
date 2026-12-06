@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T20:37:23.346334+00:00",
+  "updated_at": "2026-12-06T03:30:18.872014+00:00",
   "consecutive_failures": 1,
   "last_result": "failure",
   "hold_reason": "",
-  "run_url": "https://github.com/mwithgod3952/Biz-Voyager/actions/runs/47565233391",
+  "run_url": "https://github.com/mwithgod3952/Biz-Voyager/actions/runs/47602055304",
   "automation_status": {
     "timestamp": "2026-05-03T15:56:10+09:00",
     "last_successful_run_id": "promote-staging-20260503155346479135-f5984a68",
